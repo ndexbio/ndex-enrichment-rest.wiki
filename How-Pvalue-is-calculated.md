@@ -10,7 +10,8 @@ This service uses [HypergeometricDistribution](https://en.wikipedia.org/wiki/Hyp
 
 The **population size** is set to the number of unique genes in all networks visible to enrichment. 
 
-The **number of successes** is set to the number unique genes for a given network. (this might be wrong, should the code be changed to get count of number of networks where # of matched genes occur?)
+The **number of successes** is set to the number unique genes for a given network. 
+  (this might be wrong, should the code be changed to get count of number of networks where # of matched genes occur?)
 
 The **sample size** is set to the number of unique genes in the query. 
 
