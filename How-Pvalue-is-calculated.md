@@ -8,7 +8,13 @@ Overview
 This service uses [HypergeometricDistribution](https://en.wikipedia.org/wiki/Hypergeometric_distribution) to calculate Pvalues for each enrichment result leveraging the **cumulativeProbability** function to get the pvalue. (If this is wrong please let me know and I can change it). 
 
 
-The **population size** is set to the number of unique genes in all networks visible to enrichment. The **number of successes** is set to the number unique genes for a given network. The **sample size** is set to the number of unique genes in the query. To get the pvalue the unique number of matching genes is passed to the **cumulativeProbability** function. 
+The **population size** is set to the number of unique genes in all networks visible to enrichment. 
+
+The **number of successes** is set to the number unique genes for a given network. 
+
+The **sample size** is set to the number of unique genes in the query. 
+
+To get the pvalue the unique number of matching genes is passed to the **cumulativeProbability** function. 
 
 Actual code
 ============
