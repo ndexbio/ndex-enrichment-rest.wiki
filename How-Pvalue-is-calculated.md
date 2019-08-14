@@ -18,7 +18,8 @@ Specifically the [HypergeometricDistribution class in the apache library is used
 ```Java
 
 HypergeometricDistribution hd = new HypergeometricDistribution(populationSize, 
-                                                               numberOfSuccesses, sampleSize);
+                                                               numberOfSuccesses,
+                                                               sampleSize);
 
 double pvalue = ((double)1.0 - hd.cumulativeProbability(numGenesMatch));
 ```
