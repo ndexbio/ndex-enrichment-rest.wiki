@@ -17,7 +17,7 @@ The **sample size** is set to the number of unique genes in the query.
 
 To get the p-value the unique number of matching genes is passed to the **probability** function. 
 
-The p-values are then adjusted  
+The p-values are then adjusted where each p-value is multiplied by the number of networks queried, and then divided by its rank relative to other p-values (where low p-values have a low rank and vice versa). Lower value p-values are propagated up the list so that the p-values are always ascending.
 
 Actual code
 ============
