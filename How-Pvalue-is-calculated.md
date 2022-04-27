@@ -17,6 +17,8 @@ The **sample size** is set to the number of unique genes in the query.
 
 To get the p-value the unique number of matching genes is passed to the **probability** function. 
 
+The p-values are then adjusted  
+
 Actual code
 ============
 
@@ -30,6 +32,9 @@ HypergeometricDistribution hd = new HypergeometricDistribution(populationSize,
 
 double pvalue = hd.probability(numGenesMatch);
 ```
+
+For p-value adjustment see this class: 
+https://github.com/cytoscape/ndex-enrichment-rest/blob/dev/src/main/java/org/ndexbio/enrichment/rest/engine/util/BenjaminiPValueUpdater.java
 
 Definition of values used above
 ================================
