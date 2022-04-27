@@ -30,7 +30,7 @@ HypergeometricDistribution hd = new HypergeometricDistribution(populationSize,
                                                                numberOfSuccesses,
                                                                sampleSize);
 
-double pvalue = ((double)1.0 - hd.cumulativeProbability(numGenesMatch));
+double pvalue = hd.probability(numGenesMatch);
 ```
 
 Definition of values used above
