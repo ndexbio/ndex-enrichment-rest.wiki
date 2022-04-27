@@ -1,23 +1,21 @@
-This page describes how the Pvalues are calculated for results returned from this service. The Pvalues are used in sorting the results. 
+This page describes how the p-values are calculated for results returned from this service. The p-values are used in sorting the results. 
 
-**WARNING:** THE IMPLEMENTATION IN ENRICHMENT MAY BE INCORRECTLY USING HYPERGEOMETRIC DISTRIBUTION FUNCTION. PLEASE LET ME KNOW IF THIS IS THE CASE AND I CAN FIX IT.
 
 Overview
 =========
 
-This service uses [HypergeometricDistribution](https://en.wikipedia.org/wiki/Hypergeometric_distribution) to calculate Pvalues for each enrichment result leveraging the **cumulativeProbability** function to get the pvalue. (If this is wrong please let me know and I can change it). 
-
+This service uses [HypergeometricDistribution](https://en.wikipedia.org/wiki/Hypergeometric_distribution) to calculate p-values for each enrichment result leveraging the **probability** function to get the p-value. The p-values are then adjusted using this [Benjamini, Heller, Yekutieli 2009 paper](https://royalsocietypublishing.org/doi/full/10.1098/rsta.2009.0127).
 
 The **population size** is set to the number of unique genes in all networks visible to enrichment. 
 
 The **number of successes** is set to the number unique genes for given network being examined. 
   
-    number of successess value might be wrong, should the code be changed 
+    number of successes value might be wrong, should the code be changed 
     to get count of number of networks where # of matched genes occur?
 
 The **sample size** is set to the number of unique genes in the query. 
 
-To get the pvalue the unique number of matching genes is passed to the **cumulativeProbability** function. 
+To get the p-value the unique number of matching genes is passed to the **probability** function. 
 
 Actual code
 ============
@@ -43,3 +41,5 @@ Definition of values used above
 * **sampleSize** is set to the  number of unique genes in the query
 
 * **numGenesMatch** is set to the number of genes that match the given network
+
+
