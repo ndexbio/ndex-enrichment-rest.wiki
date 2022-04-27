@@ -33,8 +33,7 @@ HypergeometricDistribution hd = new HypergeometricDistribution(populationSize,
 double pvalue = hd.probability(numGenesMatch);
 ```
 
-For p-value adjustment see this class: 
-https://github.com/cytoscape/ndex-enrichment-rest/blob/dev/src/main/java/org/ndexbio/enrichment/rest/engine/util/BenjaminiPValueUpdater.java
+For p-value adjustment see [this class](https://github.com/cytoscape/ndex-enrichment-rest/blob/dev/src/main/java/org/ndexbio/enrichment/rest/engine/util/BenjaminiPValueUpdater.java)
 
 Definition of values used above
 ================================
