@@ -42,7 +42,7 @@ To denote a note contains one or more proteins/genes a node attribute of type ``
         }, ...
    ```
 
-   Example CX2 ``node`` from [ErbB1 downstream signaling (v2.0)](https://www.ndexbio.org/viewer/networks/022d7c2f-45d1-11ed-b7d0-0ac135e8bacf):
+   Example CX2 ``node`` from [ErbB1 downstream signaling (v2.0)](https://www.ndexbio.org/viewer/networks/022d7c2f-45d1-11ed-b7d0-0ac135e8bacf) (note attributeDeclarations in this network has default value for ``type`` set to ``protein`` so the value is not needed unless an overriding value is needed):
 
    ```bash
        {
@@ -64,6 +64,23 @@ To denote a note contains one or more proteins/genes a node attribute of type ``
 
 * ``complex`` or ``proteinfamily`` or ``compartment`` - Denotes node is a complex containing more then one protein/gene that is stored in another node attribute of type ``list_of_string`` named ``member`` that contains one or more genes/proteins that match **regex** noted above
 
+   ```bash
+      {
+        "id": 55,
+        "x": 3990,
+        "y": 3430,
+        "v": {
+          "n": "RAS family",
+          "r": "RAS family",
+          "member": [
+            "hgnc.symbol:HRAS",
+            "hgnc.symbol:KRAS",
+            "hgnc.symbol:NRAS"
+          ],
+          "type": "proteinfamily"
+        }
+      },
+   ```
 
 
 
