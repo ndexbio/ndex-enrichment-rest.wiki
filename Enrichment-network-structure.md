@@ -15,6 +15,53 @@ To denote a note contains one or more proteins/genes a node attribute of type ``
 
 * ``gene`` or ``protein`` or ``geneproduct`` - Denotes the node ``name`` contains a valid gene/protein symbol matching **regex** noted above
 
+   Example CX2 ``attributeDeclarations`` from [ErbB1 downstream signaling (v2.0)](https://www.ndexbio.org/viewer/networks/022d7c2f-45d1-11ed-b7d0-0ac135e8bacf). The ``type`` node attribute has a default value of ``protein`` set in ``attributeDeclarations``:
+
+   ```bash
+        "attributeDeclarations": [
+      {
+        "nodes": {
+          "represents": {
+            "a": "r",
+            "d": "string"
+          },
+          "name": {
+            "a": "n",
+            "d": "string"
+          },
+          "member": {
+            "d": "list_of_string"
+          },
+          "alias": {
+            "d": "list_of_string"
+          },
+          "type": {
+            "v": "protein",
+            "d": "string"
+          }
+        }, ...
+   ```
+
+   Example CX2 ``node`` from [ErbB1 downstream signaling (v2.0)](https://www.ndexbio.org/viewer/networks/022d7c2f-45d1-11ed-b7d0-0ac135e8bacf):
+
+   ```bash
+       {
+        "id": 2,
+        "x": 4340,
+        "y": 4200,
+        "v": {
+          "n": "ACTR3",
+          "r": "uniprot:P32391",
+          "alias": [
+            "uniprot:P61158",
+            "uniprot:Q53QM2"
+          ]
+        }
+      },
+   ```
+
+
+
 * ``complex`` or ``proteinfamily`` or ``compartment`` - Denotes node is a complex containing more then one protein/gene that is stored in another node attribute of type ``list_of_string`` named ``member`` that contains one or more genes/proteins that match **regex** noted above
 
 
