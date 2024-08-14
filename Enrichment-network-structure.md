@@ -85,3 +85,34 @@ To denote a note contains one or more proteins/genes a node attribute of type ``
 
 
 # Configuration Mapping
+
+In this approach, a mapping of protein/gene name to node id for each network is provided under ``xx`` in json file passed to ``--dbresults`` when tool is run in ``--createdb`` mode to create the IQuery/Enrichment database
+
+Format:
+
+```bash
+"networkToGeneToNodeMap": {
+    "UUID of network on NDEx": {
+       "GENE/PROTEIN NAME NO hgnc.symbol: prefix": [ LIST OF NODE IDS ]
+    }
+}
+
+Example:
+
+```
+
+Example:
+
+```bash
+
+"networkToGeneToNodeMap": {
+    "0f066d06-5d8e-11ea-bfdc-0ac135e8bacf": {
+      "P2RY1": [
+        8577
+      ],
+      "GPR84": [
+        8628, 8690
+      ]
+     },
+}
+```
