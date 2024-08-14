@@ -74,7 +74,7 @@ To denote a note contains one or more proteins/genes a node attribute of type ``
           "r": "RAS family",
           "member": [
             "hgnc.symbol:HRAS",
-            "hgnc.symbol:KRAS",
+            "KRAS",
             "hgnc.symbol:NRAS"
           ],
           "type": "proteinfamily"
