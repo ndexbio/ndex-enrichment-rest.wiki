@@ -5,7 +5,7 @@ Extracting genes/proteins can be done in two ways: **Via Node Attributes**, or *
 
 
 
-# Via Node Attributes
+# Via Node Attributes (Preferred method)
 
 This is the classic way of denoting nodes that are proteins/genes. In this approach the code looks for specific node attributes. It is assumed the proteins/genes have a format matching this regex: ``(^[A-Z][A-Z0-9-]*$)|(^C[0-9]+orf[0-9]+$)`` and can optional have the prefix ``hgnc.symbol:`` 
 
